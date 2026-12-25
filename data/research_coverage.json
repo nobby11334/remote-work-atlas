@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21",
+  "updated_at": "2026-12-25",
   "question": "企業の出社回帰は、地方在住の新卒就職機会と卒業後転居にどう影響したか",
   "streams": [
     {
@@ -89,6 +89,17 @@
       "source": null,
       "limitation": "重複求人・常時掲載・求人メディア構成変化・実際の採用可否を調整する必要",
       "update": "求人サービスの公的データ・利用規約調査が必要"
+    },
+    {
+      "id": "office_real_estate_events",
+      "name": "出社回帰とオフィス不動産",
+      "scope": "初期比較3社・グループ、東京ビジネス地区",
+      "unit": "企業・物件イベント、月次空室率",
+      "coverage": "8件のイベント、13か月",
+      "status": "published",
+      "source": "https://github.com/nobby11334/remote-work-atlas/blob/main/data/office_real_estate.json",
+      "limitation": "探索的事例。契約・資本/金融関係・働きかけ・因果効果は未確認。代表標本ではない。",
+      "update": "手動で一次資料確認・追記"
     }
   ],
   "methodology": "出所・統計母集団・時点・地理単位・推定上の限界が揃ったものだけ比較。原因と相関を区別し、未収集をゼロ扱いしない。"

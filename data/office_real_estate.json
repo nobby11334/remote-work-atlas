@@ -1,0 +1,227 @@
+{
+  "as_of": "2026-12-25",
+  "market": {
+    "scope": "東京ビジネス地区（千代田・中央・港・新宿・渋谷）主要貸事務所ビル",
+    "source": "https://e-miki.com/rent/tokyo.html",
+    "rent_source": "https://www.jutaku-s.com/news/id/107355",
+    "rent_month": "2026-11",
+    "rent_yen_per_tsubo": 24490,
+    "rent_yoy_percent": 14.93,
+    "vacancy_monthly": [
+      {
+        "month": "2025-11",
+        "vacancy_percent": 2.44
+      },
+      {
+        "month": "2025-12",
+        "vacancy_percent": 2.22
+      },
+      {
+        "month": "2026-01",
+        "vacancy_percent": 2.15
+      },
+      {
+        "month": "2026-02",
+        "vacancy_percent": 2.2
+      },
+      {
+        "month": "2026-03",
+        "vacancy_percent": 2.22
+      },
+      {
+        "month": "2026-04",
+        "vacancy_percent": 2.2
+      },
+      {
+        "month": "2026-05",
+        "vacancy_percent": 2.07
+      },
+      {
+        "month": "2026-06",
+        "vacancy_percent": 1.99
+      },
+      {
+        "month": "2026-07",
+        "vacancy_percent": 1.95
+      },
+      {
+        "month": "2026-08",
+        "vacancy_percent": 1.87
+      },
+      {
+        "month": "2026-09",
+        "vacancy_percent": 1.85
+      },
+      {
+        "month": "2026-10",
+        "vacancy_percent": 1.75
+      },
+      {
+        "month": "2026-11",
+        "vacancy_percent": 1.72
+      }
+    ]
+  },
+  "companies": [
+    {
+      "id": "amazon",
+      "name": "Amazon / AWS",
+      "industry": "EC・クラウド",
+      "policy": "原則週5日（グループ方針。例外あり）",
+      "scope": "グローバル発表。日本の職種別適用は未調査",
+      "hq": null,
+      "office": "麻布台ヒルズ（港区・新拠点）",
+      "property_links": [
+        {
+          "entity": "森ビル",
+          "role": "再開発の特定建築者（賃貸人とは限らない）",
+          "source": "https://www.mori.co.jp/projects/azabudaihills/"
+        }
+      ],
+      "lease_type": null,
+      "lessor": null,
+      "lease_signed_on": null,
+      "lease_end_on": null,
+      "area_sqm": null,
+      "capital_links": null,
+      "banks": null,
+      "policy_source": "https://www.aboutamazon.com/news/company-news/ceo-andy-jassy-latest-update-on-amazon-return-to-office-manager-team-ratio",
+      "office_source": "https://press.aboutamazon.com/jp/2026/5/amazon-expands-tokyo-office",
+      "note": "出社方針の発表・開始が新拠点開設に先行。賃貸借契約の締結日は未確認。"
+    },
+    {
+      "id": "lycorp",
+      "name": "LINEヤフー",
+      "industry": "インターネットサービス",
+      "policy": "原則週3日以上",
+      "scope": "所属オフィス・部署別の例外あり",
+      "hq": "東京ガーデンテラス紀尾井町（千代田区）",
+      "office": "赤坂トラストタワー（港区・新拠点）",
+      "property_links": [
+        {
+          "entity": "ブラックストーン運営の不動産ファンド",
+          "role": "紀尾井町物件の取得契約発表（2024-12-12）",
+          "source": "https://www.blackstone.com/jp/insights/article/blackstone-announces-acquisition-of-tokyo-garden-terrace-kioicho-japans-largest-ever-real-estate-investment-by-a-foreign-investor/"
+        },
+        {
+          "entity": "森トラスト・NTT都市開発",
+          "role": "赤坂の事業主（賃貸人とは限らない）",
+          "source": "https://www.mori-trust.co.jp/assets/media/20251015.pdf"
+        }
+      ],
+      "lease_type": null,
+      "lessor": null,
+      "lease_signed_on": null,
+      "lease_end_on": null,
+      "area_sqm": null,
+      "capital_links": null,
+      "banks": null,
+      "policy_source": "https://www.lycorp.co.jp/ja/recruit/workplace/environment/",
+      "office_source": "https://www.lycorp.co.jp/ja/news/release/020276/",
+      "hq_source": "https://www.lycorp.co.jp/ja/company/overview",
+      "note": "2026年4月の同一発表で、新拠点開設に伴う週3日出社への段階移行を明示。契約・投資家の要請が原因かは不明。"
+    },
+    {
+      "id": "cybozu",
+      "name": "サイボウズ",
+      "industry": "業務ソフトウェア",
+      "policy": "チームと個人の条件マッチング（職種別）",
+      "scope": "全職種フルリモートではない",
+      "hq": "東京日本橋タワー（中央区）",
+      "office": "東京日本橋タワー",
+      "property_links": [
+        {
+          "entity": "住友不動産",
+          "role": "物件の賃貸オフィス紹介主体（個社契約は未確認）",
+          "source": "https://office-b.sumitomo-rd.co.jp/nihombashi/"
+        }
+      ],
+      "lease_type": null,
+      "lessor": null,
+      "lease_signed_on": null,
+      "lease_end_on": null,
+      "area_sqm": null,
+      "capital_links": null,
+      "banks": null,
+      "policy_source": "https://cybozu.co.jp/recruit/workplace/remotework/",
+      "office_source": "https://cybozu.co.jp/company/locations/tokyo/",
+      "hq_source": "https://cybozu.co.jp/company/profile/",
+      "note": "都心にオフィスを構えつつ条件別に働く場所を選べる比較候補。出社強化の履歴は未調査。"
+    }
+  ],
+  "events": [
+    {
+      "company_id": "amazon",
+      "date": "2024-09-16",
+      "precision": "day",
+      "kind": "policy_announcement",
+      "description": "CEOが週5日を基本とする出社方針を発表。文化・協働・学習などを理由に説明。",
+      "source": "https://www.aboutamazon.com/news/company-news/ceo-andy-jassy-latest-update-on-amazon-return-to-office-manager-team-ratio",
+      "scope": "グループ全体の方針"
+    },
+    {
+      "company_id": "amazon",
+      "date": "2025-01-02",
+      "precision": "day",
+      "kind": "policy_effective",
+      "description": "新方針の開始日（発表上）。例外あり。",
+      "source": "https://www.aboutamazon.com/news/company-news/ceo-andy-jassy-latest-update-on-amazon-return-to-office-manager-team-ratio",
+      "scope": "グループ全体の方針"
+    },
+    {
+      "company_id": "amazon",
+      "date": "2026-05-18",
+      "precision": "day",
+      "kind": "office_open",
+      "description": "麻布台ヒルズに新拠点開設、AWSチームが入居開始。Amazon日本法人の一部チームは年内移転予定と発表。",
+      "source": "https://press.aboutamazon.com/jp/2026/5/amazon-expands-tokyo-office",
+      "scope": "日本の両法人"
+    },
+    {
+      "company_id": "lycorp",
+      "date": "2024-12-12",
+      "precision": "day",
+      "kind": "property_transaction_announcement",
+      "description": "本社所在物件の取得契約をブラックストーンが発表。発表時点のオフィス稼働率は100%と説明。",
+      "source": "https://www.blackstone.com/jp/insights/article/blackstone-announces-acquisition-of-tokyo-garden-terrace-kioicho-japans-largest-ever-real-estate-investment-by-a-foreign-investor/",
+      "scope": "物件全体、LINEヤフー固有の契約ではない"
+    },
+    {
+      "company_id": "lycorp",
+      "date": "2024-12-13",
+      "precision": "day",
+      "kind": "policy_announcement",
+      "description": "2025年4月より出社日を設定すると発表。",
+      "source": "https://www.lycorp.co.jp/ja/news/announcements/016684/",
+      "scope": "当時の発表に定める雇用区分"
+    },
+    {
+      "company_id": "lycorp",
+      "date": "2025-04",
+      "precision": "month",
+      "kind": "policy_effective",
+      "description": "カンパニー部門は原則週1回、それ以外は原則月1回の出社へ変更（発表上）。",
+      "source": "https://www.lycorp.co.jp/ja/news/announcements/016684/",
+      "scope": "部門別"
+    },
+    {
+      "company_id": "lycorp",
+      "date": "2026-04-01",
+      "precision": "day",
+      "kind": "office_open",
+      "description": "赤坂トラストタワーに新拠点を開設。本社所在地は紀尾井町のまま。",
+      "source": "https://www.lycorp.co.jp/ja/news/release/020276/",
+      "scope": "赤坂オフィス"
+    },
+    {
+      "company_id": "lycorp",
+      "date": "2026-04-01",
+      "precision": "day",
+      "kind": "policy_announcement",
+      "description": "赤坂オフィスの開設に伴い、原則週3回出社へ段階的に移行すると同時発表。",
+      "source": "https://www.lycorp.co.jp/ja/news/release/020276/",
+      "scope": "段階移行、個別開始日・例外は未確認"
+    }
+  ],
+  "caveat": "探索的な事例記録。企業の賃貸借契約、貸主による要求、資本関係・融資条件、意思決定資料は未確認。因果の証明・不正の指摘ではない。"
+}
